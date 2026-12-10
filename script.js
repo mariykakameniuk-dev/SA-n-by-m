@@ -22,67 +22,43 @@ const items = [
   
 /* КРЕМ */
 
-{name:"Крем + Гідрейтер",tags:"крем гідрейтер",desc:" крем + гідрейтер",oldPrice: 918,price: 818,icon:"🧴💋",img:"images/hydrater-krem.jpg"},
-{name:"Крем + Максимайзер",tags:"крем",desc:" крем + максимайзер",oldPrice: 918,price: 818,icon:"🧴💋",img:"images/krem-max.jpg"},
-{name:"3 Крема",tags:"крем",desc:" 3 крема",oldPrice: 1077,price: 977,icon:"🧴🧴🧴",img:"images/3-krema.jpg"},
-{name:"Парфум10 + Крем",tags:"крем парфум",desc:" парфум 10 мл + крем",oldPrice: 1058,price: 908,icon:"🌸🧴",img:"images/parfum-krem.jpg"},
-{name:"Лосьйон250 + Крем",tags:"лосьйон крем",desc:" лосьйон250 + крем",oldPrice: 1158,price: 1008,icon:"🧴💚",images:["images/krem.jpg","images/losyon250.jpg"]},
-{name:"Тверде мило + Крем",tags:"мило крем",desc:" тверде мило + крем",oldPrice: 948,price: 820,icon:"🧼🧴",img:"images/soap-krem.jpg"},
-{name:"Міст + Крем",tags:"крем",desc:" міст + крем",oldPrice: 1348,price: 1150,icon:"✨🧴",img:"images/mist-krem.jpg"},
+{name:"Крем + Гідрейтер",tags:"крем гідрейтер",desc:" крем + гідрейтер",oldPrice: 958,price: 858,icon:"🧴💋",img:"images/hydrater-krem.jpg"},
+{name:"Крем + Максимайзер",tags:"крем",desc:" крем + максимайзер",oldPrice: 958,price: 858,icon:"🧴💋",img:"images/krem-max.jpg"},
+{name:"3 Крема",tags:"крем",desc:" 3 крема",oldPrice: 1197,price: 1089,icon:"🧴🧴🧴",img:"images/3-krema.jpg"},
+{name:"Парфум10 + Крем",tags:"крем парфум",desc:" парфум 10 мл + крем",oldPrice: 1148,price: 989,icon:"🌸🧴",img:"images/parfum-krem.jpg"},
+{name:"Лосьйон250 + Крем",tags:"лосьйон крем",desc:" лосьйон250 + крем",oldPrice: 1248,price: 1089,icon:"🧴💚",images:["images/krem.jpg","images/losyon250.jpg"]},
+{name:"Тверде мило + Крем",tags:"мило крем",desc:" тверде мило + крем",oldPrice: 948,price: 819,icon:"🧼🧴",img:"images/soap-krem.jpg"},
 
 
   
 /* ПАРФУМИ */
-{name:"Парфум10 + Максимайзер",tags:"парфум",desc:" парфум10 + максимайзер",oldPrice: 1258,price: 1108,icon:"🌸💋",images:["images/maximazer.jpg","images/parfum10.jpg"]},
-{name:"Парфум10 + Парфум50",tags:"парфум",desc:" парфум 10 мл + парфум 50 мл",oldPrice: 2898,price: 2648,icon:"🌸💫",images:["images/parfum10.jpg","images/parfum50.jpg"]},
-{name:"Міст + Парфум10",tags:"парфум",desc:" міст + парфум",oldPrice: 1898,price: 1700,icon:"✨🌸",img:"images/mist-parfum.jpg"},
-{name:"Міксологія",tags:"парфум",desc:" 5 парфумів 10 мл",oldPrice: 3495,price: 2799,icon:"🌺✨",img:"images/mixology.jpg"},
+{name:"Парфум10 + Максимайзер",tags:"парфум",desc:" парфум10 + максимайзер",oldPrice: 1308,price: 1158,icon:"🌸💋",images:["images/maximazer.jpg","images/parfum10.jpg"]},
+{name:"Парфум10 + Парфум50",tags:"парфум",desc:" парфум 10 мл + парфум 50 мл",oldPrice: 3048,price: 2589,icon:"🌸💫",images:["images/parfum10.jpg","images/parfum50.jpg"]},
+{name:"Міксологія",tags:"парфум",desc:" 5 парфумів 10 мл",oldPrice: 3745,price: 2996,icon:"🌺✨",img:"images/mixology.jpg"},
 
 /* ДІМ */
 {name:"2 Дифузора",tags:"диф",desc:" 2 дифузора",oldPrice: 1898,price: 1698,icon:"🏠🏠",img:"images/2-dif.jpg"},
 {name:"Свічка + Дифузор",tags:"диф",desc:" свічка + дифузор",oldPrice: 1848,price: 1640,icon:"🕯️🏠",images:["images/svichka.jpg","images/dif.jpg"]},
-{name:"Мило500 + Дифузор",tags:"мило диф",desc:" мило + дифузор",oldPrice: 1648,price: 1498,icon:"🧼🏠",img:"images/soap-dif.jpg"},
 {name:"8 Дифузорів",tags:"диф",desc:" 8 дифузорів",oldPrice: 8541,price: 6643,icon:"🏠✨",img:"images/8-dif.jpg"},
 
 /* ТІЛО */
-{name:"Лосьйон250 + Гель250 + Крем",tags:"лосьйон250 + гель250 + крем",desc:" лосьйон + гель + крем",oldPrice: 1907,price: 1707,icon:"💚🧴",img:"images/body-set1.jpg"},
+{name:"Лосьйон250 + Гель250 + Крем",tags:"лосьйон250 + гель250 + крем",desc:" лосьйон + гель + крем",oldPrice: 2047,price: 1839,icon:"💚🧴",img:"images/body-set1.jpg"},
 {name:"Гель100 + Лосьйон100",tags:"лосьйон гель",desc:" гель100 + лосьйон100",oldPrice: 948,price: 748,icon:"💚💧",img:"images/body-set2.jpg"},
-{name:"Лосьйон250 + Гель250",tags:"лосьйон гель",desc:" лосьйон250 + гель250",oldPrice: 1618,price: 1418,icon:"💚✨",img:"images/body-set3.jpg"},
-{name:"Інтим250 + Гель250",tags:"гель",desc:" інтим250 + гель250",oldPrice: 1498,price: 1248,icon:"💗💧",img:"images/intim-gel.jpg"},
-{name:"Део + Гель250",tags:"гель",desc:" део + гель250",oldPrice: 1448,price: 1270,icon:"🌿💧",img:"images/deo-gel.jpg"},
-{name:"3 Крема + 3 Лосьйони + 3 Гелі",tags:"3 крема + 3 лосьйона + 3 геля",desc:"Великий набір догляду",oldPrice: 5841,price: 4591,icon:"💖🧴",img:"images/mega-set.jpg"},
-{name:"Тверде мило + Лосьйон250",tags:"мило лосьйон",desc:" тверде мило + лосьйон250",oldPrice: 1348,price: 1170,icon:"🧼💚",images:["images/tverdemylo.jpg","images/losyon250.jpg"]},
+{name:"Лосьйон250 + Гель250",tags:"лосьйон гель",desc:" лосьйон250 + гель250",oldPrice: 1648,price: 1429,icon:"💚✨",img:"images/body-set3.jpg"},
+{name:"Інтим250 + Гель250",tags:"гель",desc:" інтим250 + гель250",oldPrice: 1598,price: 1329,icon:"💗💧",img:"images/intim-gel.jpg"},
+{name:"Део + Гель250",tags:"гель",desc:" део + гель250",oldPrice: 1498,price: 1319,icon:"🌿💧",img:"images/deo-gel.jpg"},
 
 /* МІСТ */
-{name:"КОМБО містів",tags:"міст",desc:" 2 місти",oldPrice: 998,price: 798,icon:"🧴🧴🧴",img:"images/travel-combo-mist.jpg"},
-{name:"КОМБО міст150 + Лосьйон250",tags:"міст лосьйон",desc:" Міст150 + Лосьйон250",oldPrice: 1598,price: 1439,icon:"🧴🧴🧴",img:"images/combo-mist150.jpg"},
-{name:"ТРІО Гель250 + Лосьйон250 + Міст150",tags:"міст гель лосьйон",desc:" Міст150 + Гель250 + Лосьйон250",oldPrice: 2347,price: 1879,icon:"🧴🧴🧴",img:"images/trio-mist-los-gel.jpg"},
-{name:"КОМБО Міст50 + Лосьйон250",tags:"міст лосьйон",desc:" Міст50 + Лосьйон250",oldPrice: 1298,price: 1169,icon:"🧴🧴🧴",img:"images/combo-mist50.jpg"},
-{name:"Тріо містів 50мл",tags:"міст",desc:" 3 місти50",oldPrice: 1497,price: 1093,icon:"🧴🧴🧴",img:"images/3-mist50.jpg"},
 
   
 /* 🌸 ВЕСНА */
-{name:"Подарунковий набір Улюблені креми 3шт",tags:"крем",holiday:"spring",desc:"крем Фісташка + крем Шуга порн + крем Маракуя",oldPrice: 1077,price: 869,icon:"✨",img:"images/lovely.jpg"},
+{name:"Подарунковий набір Улюблені креми 3шт",tags:"крем",holiday:"spring",desc:"крем Фісташка + крем Шуга порн + крем Маракуя",oldPrice: 1197,price: 969,icon:"✨",img:"images/lovely.jpg"},
 {name:"Подарунковий набір ДЛЯ СУМОЧКИ 2.0",tags:"крем бальзам",holiday:"spring",desc:" крем Шуга порн + крем Маракуя + бальзам Лола",oldPrice: 1277,price: 1019,icon:"🏠✨",img:"images/for-bag2.jpg"},
 {name:"Подарунковий набір ДЛЯ СУМОЧКИ",tags:"spring крем парфум",holiday:"spring",desc:" парфум10 La La Lovely + бальзам брелок Glow On, Girl + крем маракуя 30 мл + крум шуга 15 мл ",oldPrice: 1816,price: 1449,icon:"👛💄",img:"images/for-bag.jpg"},
-{name:"Подарунковий набір ДЛЯ ПОДРУЖОК",tags:"spring крем бальзам",holiday:"spring",desc:"бальзам брелок Glow On, Girl + бальзам брелок Халва + крем Sugar Porn 15 мл + крем Маракуя 15 мл ",oldPrice: 1516,price: 1199,icon:"💕✨",img:"images/for-girls.jpg"},
-{name:"Подарунковий набір СОЛОДКИЙ",tags:"spring свічка диф крем",holiday:"spring",mothersDay:true,desc:"диф Круасан + свічка Круасан + спрей Груша Фрезія + крем Sugar Porn 30 мл ",oldPrice: 2856,price: 2199,icon:"🍯🕯",img:"images/sweet-set.jpg"},
-{name:"Подарунковий набір УЛЮБЛЕНІ КРЕМИ",tags:"spring крем ",holiday:"spring",mothersDay:true,desc:"5 кремів",oldPrice: 1795,price: 1399,icon:"🧴💕",img:"images/favorite-creams.jpg"},
-{name:"Подарунковий набір ВИШНЯ",tags:"spring крем диф гель лосьйон",holiday:"spring",mothersDay:true,desc:"пінка Вишня + батер Вишня + скраб Вишня + крем Вишня + диф Вишня ",oldPrice: 3495,price: 2799,icon:"🍒✨",img:"images/cherry-set.jpg"},
-{name:"Подарунковий набір Sugar porn",tags:"пінка скрад крем міст",holiday:"spring",mothersDay:true,desc:"пінка Шуга порн + скраб шуга порн + крем шуга порн 30мл + міст Шуга порн 50 мл ",oldPrice: 2346,price: 1899,icon:"✨",img:"images/sugargift.jpg"},
+{name:"Подарунковий набір ДЛЯ ПОДРУЖОК",tags:"spring крем бальзам",holiday:"spring",desc:"бальзам брелок Glow On, Girl + бальзам брелок Халва + крем Sugar Porn 15 мл + крем Маракуя 15 мл ",oldPrice: 1516,price: 1199,icon:"💕✨",img:"images/for-girls.jpg"},{name:"Подарунковий набір УЛЮБЛЕНІ КРЕМИ",tags:"spring крем ",holiday:"spring",mothersDay:true,desc:"5 кремів",oldPrice: 1795,price: 1399,icon:"🧴💕",img:"images/favorite-creams.jpg"},
 
   
-{
-  name:"Набір ТУРБОТА ПРО НЕЇ",
-  tags:"spring крем мило лосьйон гель",
-  holiday:"spring",
-  mothersDay:true,
-  desc:"гель Маркакуя + крем Маракуя + лосьйон Маракуя + мило Маракуя",
-  oldPrice:2406,
-  price:1899,
-  icon:"💕🧴",
-  img:"images/care-for-her.jpg"
-},
+
 ];
 
 function show(data){
