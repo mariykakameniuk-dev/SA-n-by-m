@@ -19,18 +19,18 @@ function setActiveButton(tag){
 const items = [
 
 
-{name:"Подарунковий набір ГУРМАНСЬКИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор ANGRY PISTACHIO + свічка VANILLA AND MILK CHOCOLATE + спрей SALTED BUTTER CROISSANT",oldPrice: 2597,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір СОКОВИТИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор DARK GRAPE & BLACKBERRY + свічка DRUNK CHERRY + спрей DARK GRAPE & BLACKBERRY",oldPrice: 2597,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір ПРЯНИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор TONKA WOOD + свічка VANILLA + спрей HOTEL SANTAL",oldPrice: 2747,price: 2199,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір BOUDOIR SECRET",tags:"свічка + дифузор",holiday:"spring",desc:"дифузор SECRET + свічка SECRET",oldPrice: 2798,price: 2199,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір BOUDOIR PUR PUR",tags:"свічка + дифузор",holiday:"spring",desc:"дифузор PUR PUR + свічка PUR PUR",oldPrice: 2798,price: 2199,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір CHOCOLATE LAYER CAKE",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор CHOCOLATE LAYER CAKE + свічка CHOCOLATE LAYER CAKE + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір GINGERBREAD",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор GINGERBREAD + свічка GINGERBREAD + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір GINGERBREAD",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор FLUFFY PANCAKES + свічка FLUFFY PANCAKES + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір HAZELNUT LATTE",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило HAZELNUT LATTE + лосьйон HAZELNUT LATTE + гель HAZELNUT LATTE + крем HAZELNUT LATTE",oldPrice: 2596,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір SUGAR PORN",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило SUGAR PORN + лосьйон SUGAR PORN + гель SUGAR PORN + крем SUGAR PORN",oldPrice: 2596,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір RASPBERRY WOOD",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило RASPBERRY WOOD + лосьйон RASPBERRY WOOD + гель RASPBERRY WOOD + крем RASPBERRY WOOD",oldPrice: 2596,price: 2099,icon:"✨",img:"images/.jpg"},
-{name:"Подарунковий набір Pur Pur",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило Pur Pur + лосьйон Pur Pur + гель Pur Pur + крем Pur Pur",oldPrice: 2596,price: 2099,icon:"✨",img:"images/.jpg"},
+{name:"Подарунковий набір ГУРМАНСЬКИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор ANGRY PISTACHIO + свічка VANILLA AND MILK CHOCOLATE + спрей SALTED BUTTER CROISSANT",oldPrice: 2597,price: 2099,icon:"✨",img:"images/one.jpg"},
+{name:"Подарунковий набір СОКОВИТИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор DARK GRAPE & BLACKBERRY + свічка DRUNK CHERRY + спрей DARK GRAPE & BLACKBERRY",oldPrice: 2597,price: 2099,icon:"✨",img:"images/two.jpg"},
+{name:"Подарунковий набір ПРЯНИЙ",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор TONKA WOOD + свічка VANILLA + спрей HOTEL SANTAL",oldPrice: 2747,price: 2199,icon:"✨",img:"images/three.jpg"},
+{name:"Подарунковий набір BOUDOIR SECRET",tags:"свічка + дифузор",holiday:"spring",desc:"дифузор SECRET + свічка SECRET",oldPrice: 2798,price: 2199,icon:"✨",img:"images/four.jpg"},
+{name:"Подарунковий набір BOUDOIR PUR PUR",tags:"свічка + дифузор",holiday:"spring",desc:"дифузор PUR PUR + свічка PUR PUR",oldPrice: 2798,price: 2199,icon:"✨",img:"images/five.jpg"},
+{name:"Подарунковий набір CHOCOLATE LAYER CAKE",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор CHOCOLATE LAYER CAKE + свічка CHOCOLATE LAYER CAKE + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/six.jpg"},
+{name:"Подарунковий набір GINGERBREAD",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор GINGERBREAD + свічка GINGERBREAD + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/seven.jpg"},
+{name:"Подарунковий набір GINGERBREAD",tags:"свічка + дифузор + спрей",holiday:"spring",desc:"дифузор FLUFFY PANCAKES + свічка FLUFFY PANCAKES + спрей SALTED BUTTER CROISSANT",oldPrice: 2647,price: 2099,icon:"✨",img:"images/eight.jpg"},
+{name:"Подарунковий набір HAZELNUT LATTE",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило HAZELNUT LATTE + лосьйон HAZELNUT LATTE + гель HAZELNUT LATTE + крем HAZELNUT LATTE",oldPrice: 2596,price: 2099,icon:"✨",img:"images/nine.jpg"},
+{name:"Подарунковий набір SUGAR PORN",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило SUGAR PORN + лосьйон SUGAR PORN + гель SUGAR PORN + крем SUGAR PORN",oldPrice: 2596,price: 2099,icon:"✨",img:"images/ten.jpg"},
+{name:"Подарунковий набір RASPBERRY WOOD",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило RASPBERRY WOOD + лосьйон RASPBERRY WOOD + гель RASPBERRY WOOD + крем RASPBERRY WOOD",oldPrice: 2596,price: 2099,icon:"✨",img:"images/eleven.jpg"},
+{name:"Подарунковий набір Pur Pur",tags:"мило + лосьйон + гель + крем",holiday:"spring",desc:"мило Pur Pur + лосьйон Pur Pur + гель Pur Pur + крем Pur Pur",oldPrice: 2596,price: 2099,icon:"✨",img:"images/twelve.jpg"},
 
 
   
