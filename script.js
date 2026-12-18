@@ -41,7 +41,6 @@ const items = [
 {name:"3 Крема",tags:"крем",desc:" 3 крема",oldPrice: 1197,price: 1089,icon:"🧴🧴🧴",img:"images/3-krema.jpg"},
 {name:"Парфум10 + Крем",tags:"крем парфум",desc:" парфум 10 мл + крем",oldPrice: 1148,price: 989,icon:"🌸🧴",img:"images/parfum-krem.jpg"},
 {name:"Лосьйон250 + Крем",tags:"лосьйон крем",desc:" лосьйон250 + крем",oldPrice: 1248,price: 1089,icon:"🧴💚",images:["images/krem.jpg","images/losyon250.jpg"]},
-{name:"Тверде мило + Крем",tags:"мило крем",desc:" тверде мило + крем",oldPrice: 948,price: 819,icon:"🧼🧴",img:"images/soap-krem.jpg"},
 
 
   
